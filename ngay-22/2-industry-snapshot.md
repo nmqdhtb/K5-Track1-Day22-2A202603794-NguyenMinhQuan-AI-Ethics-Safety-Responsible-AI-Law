@@ -4,7 +4,9 @@
 
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | Người đi bộ, người đi xe đạp và người trên các xe khác có thể bị thương hoặc tử vong dù không sử dụng dịch vụ. Hành khách và nhân viên giám sát có thể gặp tai nạn; người thân có thể chịu mất mát. Tổ chức vận hành có thể chịu tổn thất tài chính và gián đoạn hoạt động. Đây là đánh giá rủi ro ở mức ngành; hậu quả thực tế và nguy cơ được tách riêng trong từng case. |
+| 2. Mức độ high stakes | **Cao.** Hệ thống điều khiển chuyển động và phanh có thể trực tiếp ảnh hưởng đến tính mạng, sức khỏe và tài sản. Người đi đường khó biết giới hạn của xe tự lái và thường không có thời gian phản đối một quyết định sai trước va chạm. Đây là đánh giá ở mức ngành của tôi, không phải kết luận phân loại pháp lý. |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | **Cần bảo vệ chặt.** Các loại dữ liệu có thể gồm vị trí chính xác, lịch sử hành trình/điểm đón trả, hình ảnh khuôn mặt hoặc biển số gắn với cá nhân, video trong cabin và dữ liệu theo dõi sự chú ý của nhân viên. Khi hình ảnh được xử lý để nhận dạng cá nhân, có thể phát sinh dữ liệu sinh trắc học. Đây là các loại dữ liệu có thể gặp trong ngành, không khẳng định cả hai hệ thống trong bài đều thu thập tất cả các loại này; không đưa dữ liệu cá nhân thật vào bài. |
+| 4. Nhu cầu human review | **Cao, tại nhiều thời điểm.** Trước triển khai hoặc cập nhật phần mềm: kỹ sư an toàn và người phụ trách vận hành kiểm thử tình huống nguy hiểm, giới hạn hoạt động và cơ chế dừng an toàn; có quyền hoãn triển khai. Với xe thử nghiệm có người giám sát: nhân viên được đào tạo theo dõi liên tục, có quyền tiếp quản, kèm cơ chế kiểm tra sự chú ý. Với xe không người lái: bộ phận hỗ trợ và cứu hộ xử lý ngoại lệ sau khi xe đạt trạng thái an toàn; hỗ trợ từ xa không thay thế phanh khẩn cấp tại chỗ. Sau sự cố: nhóm an toàn độc lập rà soát log và quyết định điều kiện chạy lại. Đây là đề xuất kiểm soát của tôi ở mức ngành, không mô tả quy trình sẵn có của hai hãng. |
+
+Đối chiếu sau khi làm case: giữ mức high stakes **Cao**. Case Uber cho thấy có người ngồi ghế lái vẫn cần kiểm soát sự chú ý và lớp an toàn dự phòng; case Cruise cho thấy quyết định di chuyển sau va chạm cũng cần được kiểm thử. Bằng chứng và giới hạn của từng nhận định nằm trong [case 1](3-case-1.md) và [case 2](4-case-2.md).

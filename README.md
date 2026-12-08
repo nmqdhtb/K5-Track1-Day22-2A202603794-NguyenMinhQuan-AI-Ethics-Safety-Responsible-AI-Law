@@ -88,10 +88,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin đầu bài
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Ngành đã chọn: <!-- Chọn đúng một: HR / tuyển dụng · Giáo dục / AI tutor · Y tế / symptom checker / health assistant · Mobility / autonomous driving · Media / news / social / political assistant · Content creator -->
+- Họ và tên: Nguyễn Minh Quân
+- Mã học viên: 2A202603794
+- Lớp: L3 - Track 1
+- Ngành đã chọn: Mobility / autonomous driving
 
 | Mục | File |
 |---|---|

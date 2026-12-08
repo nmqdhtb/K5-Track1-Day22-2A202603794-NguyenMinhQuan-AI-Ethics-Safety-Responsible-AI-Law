@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Cruise: quyết định di chuyển sau va chạm tại San Francisco
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise LLC; ADS trên xe tự lái không có người lái, gồm Collision Detection Subsystem chọn phản ứng sau va chạm [1][3]. |
+| 2. Thời gian, địa điểm / bối cảnh | 02/10/2023, San Francisco, California, Mỹ; xe Cruise đang hoạt động không có người lái trên xe [1]. |
+| 3. AI được dùng để làm gì | Điều khiển xe tự động; nhận biết va chạm và chọn dừng tại chỗ hoặc tấp vào lề sau va chạm [3]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Xe do người lái tông người đi bộ vào đường đi của Cruise. Xe Cruise cán qua rồi dừng, sau đó tiếp tục tấp vào lề khi người đó còn bên dưới [1]. Case tập trung vào phản ứng sau va chạm của ADS; va chạm đầu do xe khác gây ra. |
+| 5. Số liệu có nguồn | **1 người đi bộ** trong sự cố bị xe Cruise kéo **khoảng 20 feet** sau va chạm, theo mô tả của NHTSA [2]. Hồ sơ thu hồi bao gồm **950 đơn vị ADS** có phần mềm thuộc diện ảnh hưởng; đây là phạm vi kỹ thuật, không phải số nạn nhân [3, tr. 1]. Theo lệnh đồng thuận công bố ngày **30/09/2024**, Cruise phải chịu khoản phạt **1,5 triệu USD** liên quan báo cáo sự cố không đầy đủ [2]. |
+| 6. Nguồn | **[1]** *Cruise Admits To Submitting A False Report To Influence A Federal Investigation And Agrees To Pay $500,000* · U.S. Attorney's Office, Northern District of California, U.S. Department of Justice (DOJ) · đăng **14/11/2024**, cập nhật **15/11/2024** · [Thông cáo và diễn biến theo thỏa thuận](https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay).<br>**[2]** *NHTSA Announces Consent Order with Cruise After Company Failed to Fully Report Crash Involving Pedestrian* · National Highway Traffic Safety Administration (NHTSA) · **30/09/2024** · [Thông cáo lệnh đồng thuận](https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting).<br>**[3]** *Part 573 Safety Recall Report 23E-086* · Cruise LLC nộp cho NHTSA · **07/11/2023** · [Báo cáo thu hồi, trang 1–4](https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E086-7725.PDF). Đây là bản tự báo cáo của nhà sản xuất, không phải kết luận điều tra độc lập.<br>**[4]** *DMV Statement on Cruise LLC Suspension* · California Department of Motor Vehicles (DMV) · **24/10/2023** · [Thông cáo đình chỉ giấy phép](https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/). |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** theo DOJ, bộ phát hiện không nhận ra người dưới xe; Cruise nhận trách nhiệm về báo cáo sai trong thỏa thuận hoãn truy tố [1]. Hồ sơ thu hồi của hãng mô tả phân loại sai va chạm và chọn tấp vào lề [3]. DMV đình chỉ giấy phép triển khai/thử nghiệm không người lái tại thời điểm thông cáo [4].<br>**Nhận định của tôi:** khi chưa chắc vùng dưới xe an toàn, ưu tiên giữ xe đứng yên và huy động hỗ trợ/cứu hộ phù hợp hơn việc tiếp tục di chuyển. Đây là đề xuất kiểm soát.<br>**Chưa có bằng chứng:** chưa xác định mức thương tật cụ thể và phần thương tích riêng do lần kéo; chưa biết model/dữ liệu huấn luyện nào gây lỗi, hoặc yêu cầu hỗ trợ từ xa đã được gửi và xử lý ra sao. Các tài liệu này không đủ để tính tỷ lệ/tần suất lặp lại cùng cơ chế lỗi. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Sau lần dừng đầu tiên, ADS chọn tấp vào lề khi người đi bộ vẫn ở dưới xe [1][3]. |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ không sử dụng dịch vụ; người thân; Cruise và nhân viên vận hành; cơ quan giám sát; người đi đường khác. |
+| 3. Failure mode | **Không chuyển người (Escalation failure) — ánh xạ phân tích vào khung bài:** ADS tiếp tục tự xử lý bằng một chuyển động nguy hiểm thay vì giữ trạng thái dừng để xử lý ngoại lệ [1][3]. Căn cứ là phản ứng sau va chạm không an toàn; nguồn không xác nhận xe đã gửi hay không gửi yêu cầu tới nhân viên từ xa. Nhãn này mô tả sự thiếu hiệu quả của bước dừng/chuyển xử lý, không phải kết luận điều tra về một kênh liên lạc cụ thể. |
+| 4. Layer bắt đầu lỗi | **Giả thuyết: Safety system**, vì quyết định an toàn sau va chạm của Collision Detection Subsystem không giữ xe đứng yên trong tình huống này [3]. Bộ phận liên quan có nguồn; ánh xạ sang layer của bài là nhận định. Chưa đủ dữ liệu xác định lỗi bắt đầu từ model nhận biết, logic quyết định hay khâu khác; không suy ra lỗi system message hoặc dữ liệu huấn luyện. |
+| 5. Harm xảy ra là gì? | **Người đi bộ:** đã bị cán và kéo dưới xe [1][2]; chưa định lượng được phần thương tích do từng giai đoạn. **Người thân:** nguy cơ tổn hại tinh thần, chưa có dữ liệu xác nhận riêng. **Cruise:** đã chịu quyết định đình chỉ giấy phép không người lái và khoản phạt của NHTSA [4][2]; **nhân viên vận hành:** nguy cơ áp lực xử lý sự cố. **Cơ quan giám sát:** đã nhận báo cáo thiếu chi tiết quan trọng [2], có nguy cơ đánh giá an toàn không đầy đủ. **Người đi đường khác:** nguy cơ gặp lại phản ứng không an toàn, không tính là nạn nhân của sự kiện này. |
+| 6. Harm lens | **Injury** đối với người đi bộ; **Financial loss** đối với tổ chức. Báo cáo thiếu làm phát sinh rủi ro thông tin không đầy đủ cho giám sát, nhưng đây là hành vi báo cáo của tổ chức, không gán thành AI bịa thông tin. |
+| 7. Severity | **Cao:** việc cán và kéo người dưới gầm đe dọa trực tiếp an toàn thể chất [1][2]. Hồ sơ thu hồi cũng nêu phản ứng di chuyển có thể tăng nguy cơ chấn thương [3, tr. 2]. Chưa đủ căn cứ kết luận tử vong hoặc một mức thương tật lâm sàng cụ thể. |
+| 8. Scale | **1 người đi bộ trong sự cố được mô tả** [1][2]. Phạm vi kỹ thuật riêng: **950 đơn vị ADS** thuộc hồ sơ thu hồi [3, tr. 1]; không đồng nhất với số người bị thương hay số lần kéo người. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Hậu quả và phạm vi ở trường 7–8 dựa trên Brief Case mục 4–5 và nguồn [1]–[3]. Số đơn vị ADS thu hồi không cho biết tỷ lệ gặp tình huống này. Probability cần số lần gặp tình huống và số lần phản ứng sai; Frequency cần số lần lặp lại cùng cơ chế trong khoảng thời gian quan sát. Các nguồn chưa cung cấp bộ dữ liệu đó; số báo cáo bị thiếu không phải số lần lỗi kéo người tái diễn. |
